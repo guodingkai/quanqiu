@@ -1,0 +1,34 @@
+R_DEF: Internal format may change without notice
+local
+color bg_primary
+color ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string action_clear
+string action_copy
+string action_delete
+string action_new_chat
+string action_regenerate
+string action_send
+string action_settings
+string action_stop
+string action_toolbox
+string app_name
+string hint_input
+string status_online
+string status_typing
+string tab_about
+string tab_api
+string tab_appearance
+string tab_character
+string toast_api_not_configured
+string toast_copied
+string toast_deleted
+string toast_saved
+string welcome_subtitle
+string welcome_title
+style Theme.AICompanion
+xml backup_rules
+xml data_extraction_rules
+xml network_security_config

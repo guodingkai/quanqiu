@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">AI Companion</string>
+    <string name="welcome_title">你好，我是你的 AI</string>
+    <string name="welcome_subtitle">无论是聊天解闷、倾诉心事，还是探讨问题，我都在这里陪你。先配置好 API，然后开始我们的对话吧～</string>
+    <string name="hint_input">对 TA 说点什么...</string>
+    <string name="action_send">发送</string>
+    <string name="action_stop">停止生成</string>
+    <string name="action_settings">设置</string>
+    <string name="action_toolbox">工具箱</string>
+    <string name="action_new_chat">新对话</string>
+    <string name="action_delete">删除</string>
+    <string name="action_clear">清空</string>
+    <string name="action_copy">复制</string>
+    <string name="action_regenerate">重新生成</string>
+    <string name="status_online">在线</string>
+    <string name="status_typing">正在输入...</string>
+    <string name="toast_api_not_configured">请先在设置中配置 API</string>
+    <string name="toast_copied">已复制</string>
+    <string name="toast_saved">已保存</string>
+    <string name="toast_deleted">已删除</string>
+    <string name="tab_character">角色</string>
+    <string name="tab_api">API</string>
+    <string name="tab_appearance">外观</string>
+    <string name="tab_about">关于</string>
+</resources>
