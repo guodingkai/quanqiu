@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>幸运抽奖 - 后台管理</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-page">
+  <div class="admin-container">
+    <header class="admin-header">
+      <h1>抽奖后台管理</h1>
+      <div class="header-actions">
+        <button id="export-btn" class="btn btn-secondary">导出数据</button>
+        <label class="btn btn-secondary" for="import-file">导入数据</label>
+        <input type="file" id="import-file" accept="application/json" hidden>
+        <button id="reset-btn" class="btn btn-danger">清空全部</button>
+      </div>
+    </header>
+
+    <main class="admin-main">
+      <section class="panel">
+        <h2>当前抽奖</h2>
+        <div class="draw-control">
+          <label>
+            选择奖项
+            <select id="draw-prize"></select>
+          </label>
+          <label>
+            本轮抽出人数
+            <input type="number" id="draw-count" min="1" value="1">
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="exclude-winners" checked>
+            已中奖者不再参与
+          </label>
+          <button id="start-draw-btn" class="btn btn-primary btn-large">开始抽奖</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>奖项设置</h2>
+        <div class="form-inline">
+          <input type="text" id="prize-name" placeholder="奖项名称，如：一等奖">
+          <input type="number" id="prize-total" placeholder="中奖总人数" min="1" value="1">
+          <button id="add-prize-btn" class="btn btn-primary">添加奖项</button>
+        </div>
+        <table class="data-table">
+          <thead>
+            <tr><th>奖项</th><th>剩余/总数</th><th>操作</th></tr>
+          </thead>
+          <tbody id="prizes-tbody"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>参与人员</h2>
+        <div class="form-inline">
+          <input type="text" id="participant-name" placeholder="姓名">
+          <input type="text" id="participant-dept" placeholder="部门/备注（可选）">
+          <button id="add-participant-btn" class="btn btn-primary">添加</button>
+        </div>
+        <div class="batch-import">
+          <textarea id="batch-names" placeholder="批量粘贴姓名，每行一个，可带备注用逗号分隔，如：张三,技术部"></textarea>
+          <button id="batch-add-btn" class="btn btn-secondary">批量导入</button>
+        </div>
+        <table class="data-table">
+          <thead>
+            <tr><th>姓名</th><th>备注</th><th>状态</th><th>操作</th></tr>
+          </thead>
+          <tbody id="participants-tbody"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>中奖记录</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>时间</th><th>奖项</th><th>中奖人</th></tr>
+          </thead>
+          <tbody id="history-tbody"></tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

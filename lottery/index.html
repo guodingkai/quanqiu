@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>幸运抽奖 - 展示屏</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="display-page">
+  <div class="display-bg"></div>
+  <div class="display-container">
+    <header class="display-header">
+      <h1 id="prize-title">幸运大抽奖</h1>
+      <p id="prize-subtitle">敬请期待</p>
+    </header>
+
+    <main class="display-main">
+      <div class="roller-wrap">
+        <div id="roller" class="roller">准备开始</div>
+      </div>
+      <div id="winners-panel" class="winners-panel hidden">
+        <h2>中奖名单</h2>
+        <div id="winners-list" class="winners-list"></div>
+      </div>
+    </main>
+
+    <footer class="display-footer">
+      <button id="fullscreen-btn" class="btn btn-ghost">全屏显示</button>
+      <span id="status-text">等待开始</span>
+    </footer>
+  </div>
+
+  <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+
+  <script src="app.js"></script>
+  <script src="display.js"></script>
+</body>
+</html>
